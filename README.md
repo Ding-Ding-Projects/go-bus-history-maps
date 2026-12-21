@@ -165,3 +165,9 @@ Read the [contribution guide](docs/CONTRIBUTING.md) before adding an era or chan
 This is an independent historical project. Operating data is from GO Transit / Metrolinx; original timetable documents are linked through their public archives. Basemap data is from the Ontario Ministry of Natural Resources under the Open Government Licence – Ontario. Selected reference geography is derived from OpenStreetMap contributors under ODbL 1.0. Full terms and source links are in [SOURCES.md](docs/SOURCES.md).
 
 Data used in this product or service is provided with the permission of Metrolinx. Metrolinx makes no representations or warranties of any kind, express or implied, with respect to the Data and assumes no responsibility for the accuracy or currency of the data used in this product or service.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
